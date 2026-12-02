@@ -1,0 +1,10 @@
+name = "bob-fruitlet-api-v2"
+main = "entry.py"
+
+compatibility_date = "2026-11-20"
+compatibility_flags = ["python_workers"]
+
+[[d1_databases]]
+binding = "bob_fruitlet_db"
+database_name = "bob-fruitlet-db"
+database_id = "83355cb6-3c84-470d-a5e6-c9d719cf97cd"
